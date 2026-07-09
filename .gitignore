@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# SUMO generated files (keep source XML, ignore compiled outputs if large)
+*.net.xml.bak
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
