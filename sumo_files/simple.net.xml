@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- generated on 2026-07-07T16:43:54.415577+05:30 by Eclipse SUMO netconvert 1.27.1
+<!-- generated on 2026-07-13T13:16:25.152307+05:30 by Eclipse SUMO netconvert 1.27.1
 <netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
 
     <input>
@@ -17,14 +17,16 @@
 
 <net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
 
-    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,500.00,0.00" origBoundary="0.00,0.00,500.00,0.00" projParameter="!"/>
+    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,1500.00,0.00" origBoundary="0.00,0.00,1500.00,0.00" projParameter="!"/>
 
     <edge id="AB" from="A" to="B" priority="-1">
-        <lane id="AB_0" index="0" speed="13.89" length="500.00" shape="0.00,-4.80 500.00,-4.80"/>
-        <lane id="AB_1" index="1" speed="13.89" length="500.00" shape="0.00,-1.60 500.00,-1.60"/>
+        <lane id="AB_0" index="0" speed="13.89" length="1500.00" shape="0.00,-11.20 1500.00,-11.20"/>
+        <lane id="AB_1" index="1" speed="13.89" length="1500.00" shape="0.00,-8.00 1500.00,-8.00"/>
+        <lane id="AB_2" index="2" speed="13.89" length="1500.00" shape="0.00,-4.80 1500.00,-4.80"/>
+        <lane id="AB_3" index="3" speed="13.89" length="1500.00" shape="0.00,-1.60 1500.00,-1.60"/>
     </edge>
 
-    <junction id="A" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="0.00,0.00 0.00,-6.40"/>
-    <junction id="B" type="dead_end" x="500.00" y="0.00" incLanes="AB_0 AB_1" intLanes="" shape="500.00,-6.40 500.00,0.00"/>
+    <junction id="A" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="0.00,0.00 0.00,-12.80"/>
+    <junction id="B" type="dead_end" x="1500.00" y="0.00" incLanes="AB_0 AB_1 AB_2 AB_3" intLanes="" shape="1500.00,-12.80 1500.00,0.00"/>
 
 </net>
